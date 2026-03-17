@@ -1,0 +1,116 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <div class="flex items-center justify-between mb-8">
+    <div>
+      <h1 class="text-3xl font-extrabold text-primary-900">Parent Dashboard 👨‍👩‍👧‍👦</h1>
+      <p class="mt-2 text-sm text-gray-600">Overview of your children's learning progress.</p>
+    </div>
+    <button (click)="toggleAddForm()" class="bg-secondary hover:bg-orange-600 text-white px-5 py-2.5 rounded-xl font-bold shadow-md hover:shadow-lg transition-all transform hover:-translate-y-0.5 flex items-center">
+      <span class="mr-2">{{ showAddForm ? '❌' : '➕' }}</span> {{ showAddForm ? 'Cancel' : 'Add Child' }}
+    </button>
+  </div>
+
+  <!-- Add Child Form -->
+  <div *ngIf="showAddForm" class="bg-white rounded-2xl shadow-lg border border-primary-100 p-8 mb-8 animate-in fade-in slide-in-from-top duration-300">
+    <h3 class="text-xl font-bold text-gray-900 mb-6">Register a New Learner 🎈</h3>
+    <form [formGroup]="addChildForm" (ngSubmit)="onAddChild()" class="grid grid-cols-1 md:grid-cols-3 gap-6">
+      <div>
+        <label class="block text-sm font-bold text-gray-700 mb-1">Nickname</label>
+        <input type="text" formControlName="nickname" 
+          class="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-primary-500 focus:border-primary-500" 
+          placeholder="e.g. Little Leo">
+        <p *ngIf="addChildForm.get('nickname')?.touched && addChildForm.get('nickname')?.invalid" class="text-xs text-red-500 mt-1">
+          Nickname is required (min 2 chars).
+        </p>
+      </div>
+      <div>
+        <label class="block text-sm font-bold text-gray-700 mb-1">Date of Birth</label>
+        <input type="date" formControlName="dateOfBirth" 
+          class="w-full px-4 py-2 border border-gray-200 rounded-lg focus:ring-primary-500 focus:border-primary-500">
+      </div>
+      <div class="flex items-end">
+        <button type="submit" 
+          class="w-full bg-primary-500 hover:bg-primary-600 text-white font-bold py-2.5 rounded-lg transition-all shadow-sm hover:shadow-md">
+          Save Profile 🚀
+        </button>
+      </div>
+    </form>
+  </div>
+
+  <div *ngIf="isLoading" class="flex justify-center p-12">
+    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
+  </div>
+
+  <div *ngIf="!isLoading && children.length === 0" class="bg-white rounded-2xl shadow-sm border border-gray-100 p-12 text-center">
+    <div class="text-4xl mb-4">🎈</div>
+    <h3 class="text-xl font-bold text-gray-900 mb-2">No children found</h3>
+    <p class="text-gray-500 mb-6">Start by adding a child to track their learning progress.</p>
+    <button (click)="toggleAddForm()" class="bg-primary-500 hover:bg-primary-600 text-white px-6 py-3 rounded-xl font-bold transition-colors">
+      Add Your First Child
+    </button>
+  </div>
+
+  <div *ngIf="!isLoading && children.length > 0" class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- Child Card -->
+    <div *ngFor="let child of children" class="bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden hover:shadow-lg transition-shadow">
+      <div class="p-6">
+        <div class="flex items-center">
+          <img [src]="child.avatarUrl || 'https://ui-avatars.com/api/?name=' + child.nickname" [alt]="child.nickname" class="h-16 w-16 rounded-full border-4 border-primary-50">
+          <div class="ml-4">
+            <h2 class="text-xl font-bold text-gray-900">{{ child.nickname }}</h2>
+            <p class="text-sm text-gray-500 font-medium">{{ child.dateOfBirth | date:'yyyy' }} • Learning Profile</p>
+          </div>
+        </div>
+        
+        <div class="mt-6 border-t border-gray-50 pt-6">
+          <div class="flex justify-between items-center mb-2">
+            <span class="text-sm font-semibold text-gray-700">Weekly Goal</span>
+            <span class="text-sm font-bold text-success">80%</span>
+          </div>
+          <div class="w-full bg-gray-100 rounded-full h-2.5">
+            <div class="bg-success h-2.5 rounded-full" style="width: 80%"></div>
+          </div>
+        </div>
+
+        <div class="mt-6 flex space-x-3">
+          <button [routerLink]="['/parent/child', child.id]" class="flex-1 bg-primary-50 hover:bg-primary-100 text-primary-700 font-bold py-2 px-4 rounded-lg transition-colors text-center text-sm">
+            View Profile
+          </button>
+          <button [routerLink]="['/parent/child', child.id, 'progress']" class="flex-1 bg-white border border-gray-200 hover:border-primary-300 hover:bg-gray-50 text-gray-700 font-bold py-2 px-4 rounded-lg transition-colors text-center text-sm">
+            Analytics 📊
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Recent Activity Section -->
+  <div class="mt-12 bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+    <h2 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+      <span class="mr-2">⚡</span> Recent Activity
+    </h2>
+    <div class="space-y-6">
+      <div class="flex">
+        <div class="flex-shrink-0">
+          <div class="h-10 w-10 rounded-full bg-accent bg-opacity-10 flex items-center justify-center text-accent text-xl">
+            🏆
+          </div>
+        </div>
+        <div class="ml-4">
+          <p class="text-sm font-medium text-gray-900">Leo earned the "Math Wizard" badge!</p>
+          <p class="text-xs text-gray-500 mt-1">2 hours ago</p>
+        </div>
+      </div>
+      <div class="flex">
+        <div class="flex-shrink-0">
+          <div class="h-10 w-10 rounded-full bg-secondary bg-opacity-10 flex items-center justify-center text-secondary text-xl">
+            📝
+          </div>
+        </div>
+        <div class="ml-4">
+          <p class="text-sm font-medium text-gray-900">Mia completed the "Shapes & Colors" quiz.</p>
+          <p class="text-xs text-gray-500 mt-1">Yesterday at 4:30 PM</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,81 @@
+<div class="min-h-[80vh] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-md w-full bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+    <!-- Header -->
+    <div class="bg-primary-50 py-6 px-8 text-center border-b border-primary-100">
+      <h2 class="text-3xl font-extrabold text-primary-600 tracking-tight">
+        Join the Fun! 🚀
+      </h2>
+      <p class="mt-2 text-sm text-gray-600 font-medium">
+        Create an account to start your learning journey.
+      </p>
+    </div>
+
+    <!-- Form -->
+    <div class="p-8">
+      <form class="space-y-4" [formGroup]="registerForm" (ngSubmit)="onSubmit()">
+        <div *ngIf="errorMessage" class="bg-red-50 text-red-600 p-3 rounded-lg text-sm font-semibold text-center border border-red-200">
+          {{ errorMessage }}
+        </div>
+
+        <div class="grid grid-cols-2 gap-4">
+          <div>
+            <label for="firstName" class="block text-sm font-bold text-gray-700">First Name</label>
+            <input id="firstName" formControlName="firstName" type="text" required
+              class="mt-1 focus:ring-primary-500 focus:border-primary-500 block w-full sm:text-sm border-gray-300 rounded-lg py-2.5 px-3 bg-gray-50 text-gray-900 border"
+              placeholder="John">
+          </div>
+          <div>
+            <label for="lastName" class="block text-sm font-bold text-gray-700">Last Name</label>
+            <input id="lastName" formControlName="lastName" type="text" required
+              class="mt-1 focus:ring-primary-500 focus:border-primary-500 block w-full sm:text-sm border-gray-300 rounded-lg py-2.5 px-3 bg-gray-50 text-gray-900 border"
+              placeholder="Doe">
+          </div>
+        </div>
+
+        <div>
+           <label for="email" class="block text-sm font-bold text-gray-700">Email Address</label>
+           <input id="email" formControlName="email" type="email" autocomplete="email" required
+              class="mt-1 focus:ring-primary-500 focus:border-primary-500 block w-full sm:text-sm border-gray-300 rounded-lg py-2.5 px-3 bg-gray-50 text-gray-900 border"
+              placeholder="you@example.com">
+        </div>
+
+        <div>
+           <label for="password" class="block text-sm font-bold text-gray-700">Password</label>
+           <input id="password" formControlName="password" type="password" required
+              class="mt-1 focus:ring-primary-500 focus:border-primary-500 block w-full sm:text-sm border-gray-300 rounded-lg py-2.5 px-3 bg-gray-50 text-gray-900 border"
+              placeholder="••••••••">
+        </div>
+        
+        <!-- Role Selection -->
+        <div>
+           <label class="block text-sm font-bold text-gray-700 mb-2">I am registering as a...</label>
+           <div class="flex space-x-4">
+             <label class="flex items-center cursor-pointer">
+               <input type="radio" formControlName="role" value="Parent" class="text-primary-600 focus:ring-primary-500 h-4 w-4 border-gray-300">
+               <span class="ml-2 text-sm text-gray-700 font-medium">Parent 👪</span>
+             </label>
+             <label class="flex items-center cursor-pointer">
+               <input type="radio" formControlName="role" value="Child" class="text-secondary focus:ring-secondary h-4 w-4 border-gray-300">
+               <span class="ml-2 text-sm text-gray-700 font-medium">Student 🎒</span>
+             </label>
+           </div>
+        </div>
+
+        <div class="pt-2">
+          <button type="submit" [disabled]="isLoading"
+            class="group w-full flex justify-center py-3 px-4 border border-transparent text-sm font-bold rounded-xl text-white bg-secondary hover:bg-orange-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-secondary transition-all shadow-md hover:shadow-lg disabled:opacity-70">
+            <span *ngIf="isLoading">Creating account... ⚙️</span>
+            <span *ngIf="!isLoading">Register Now ✨</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-6 text-center text-sm">
+        <span class="text-gray-600 font-medium">Already have an account? </span>
+        <a routerLink="/auth/login" class="font-bold text-secondary hover:text-orange-600 transition-colors">
+          Sign In
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

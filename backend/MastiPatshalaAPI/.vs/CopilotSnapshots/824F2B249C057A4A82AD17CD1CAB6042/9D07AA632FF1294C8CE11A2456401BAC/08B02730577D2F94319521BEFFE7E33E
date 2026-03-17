@@ -1,0 +1,14 @@
+﻿using MastiPatshalaAPI.Models;
+
+namespace MastiPatshalaAPI.Repositories.Interfaces;
+
+public interface IRewardRepository
+{
+    Task<Reward?> GetByIdAsync(Guid id);
+    Task<IEnumerable<Reward>> GetAllAsync();
+    Task AddAsync(Reward entity);
+    void Update(Reward entity);
+    void Remove(Reward entity);
+    Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
+}
+

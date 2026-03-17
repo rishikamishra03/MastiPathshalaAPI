@@ -1,0 +1,6 @@
+@MastiPatshalaAPI_HostAddress = http://localhost:5231
+
+GET {{MastiPatshalaAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

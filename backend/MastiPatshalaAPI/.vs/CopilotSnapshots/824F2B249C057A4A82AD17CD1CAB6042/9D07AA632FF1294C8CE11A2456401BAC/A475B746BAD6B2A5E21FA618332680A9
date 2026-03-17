@@ -1,0 +1,37 @@
+﻿using Microsoft.EntityFrameworkCore;
+using MastiPatshalaAPI.Data;
+using MastiPatshalaAPI.Models;
+using MastiPatshalaAPI.Repositories.Interfaces;
+
+namespace MastiPatshalaAPI.Repositories.Implementations;
+
+public class ProgressRepository : IProgressRepository
+{
+    private readonly MastiPatshalaDbContext _context;
+    private readonly DbSet<Progress> _dbSet;
+
+    public ProgressRepository(MastiPatshalaDbContext context)
+    {
+        _context = context;
+        _dbSet = context.Set<Progress>();
+    }
+
+    public async Task<Progress?> GetByIdAsync(Guid id) =>
+        await _dbSet.FirstOrDefaultAsync(p => p.Id == id);
+
+    public async Task<IEnumerable<Progress>> GetAllAsync() =>
+        await _dbSet.ToListAsync();
+
+    public async Task AddAsync(Progress entity) =>
+        await _dbSet.AddAsync(entity);
+
+    public void Update(Progress entity) =>
+        _dbSet.Update(entity);
+
+    public void Remove(Progress entity) =>
+        _dbSet.Remove(entity);
+
+    public async Task<int> SaveChangesAsync(CancellationToken cancellationToken = default) =>
+        await _context.SaveChangesAsync(cancellationToken);
+}
+

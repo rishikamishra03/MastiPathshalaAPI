@@ -1,0 +1,63 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <div class="flex flex-col md:flex-row md:items-center justify-between mb-8">
+    <div>
+      <h1 class="text-3xl font-black text-gray-900 mb-2">My Courses 🎒</h1>
+      <p class="text-gray-600 font-medium">Explore new topics and continue your learning journeys.</p>
+    </div>
+
+    <!-- Category Filter -->
+    <div class="mt-4 md:mt-0 flex flex-wrap gap-2">
+      <button *ngFor="let cat of categories" 
+              (click)="filterByCategory(cat)"
+              [class]="cat === activeFilter ? 'bg-primary-600 text-white shadow-md' : 'bg-white text-gray-600 border border-gray-200 hover:bg-gray-50'"
+              class="px-4 py-2 rounded-full text-sm font-bold transition-colors shadow-sm">
+        {{ cat }}
+      </button>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+    
+    <!-- Course Card -->
+    <div *ngFor="let course of filteredCourses" class="bg-white rounded-3xl overflow-hidden border border-gray-100 shadow-sm hover:shadow-xl transition-all transform hover:-translate-y-2 flex flex-col">
+      <!-- Thumbnail Header -->
+      <div [class]="'h-32 flex items-center justify-center text-6xl relative ' + course.color">
+         {{ course.thumbnail }}
+         <div *ngIf="course.progress === 100" class="absolute top-4 right-4 bg-white/30 backdrop-blur-md rounded-full px-3 py-1 text-xs font-black text-white flex items-center shadow-sm border border-white/40">
+           COMPLETE ✅
+         </div>
+      </div>
+      
+      <!-- Content Body -->
+      <div class="p-6 flex-1 flex flex-col">
+        <span class="text-xs font-bold uppercase tracking-wider text-primary-500 mb-2">{{ course.category }}</span>
+        <h3 class="text-xl font-black text-gray-900 leading-tight mb-4">{{ course.title }}</h3>
+        
+        <div class="mt-auto">
+          <div class="flex justify-between text-sm font-bold text-gray-500 mb-2">
+             <span>{{ course.completedLessons }} / {{ course.totalLessons }} Lessons</span>
+             <span [ngClass]="{'text-success': course.progress === 100}">{{ course.progress }}%</span>
+          </div>
+          <div class="w-full bg-gray-100 rounded-full h-3 mb-6 shadow-inner overflow-hidden">
+             <div [class]="course.progress === 100 ? 'bg-success h-3 rounded-full' : 'bg-primary-500 h-3 rounded-full'" 
+                  [style.width.%]="course.progress"></div>
+          </div>
+          
+          <button [routerLink]="['/student/courses', course.id]" 
+             class="w-full py-3 rounded-xl font-bold text-sm shadow-sm transition-colors text-center"
+             [ngClass]="course.progress === 100 ? 'bg-gray-50 text-gray-600 border border-gray-200 hover:bg-gray-100' : 'bg-secondary text-white hover:bg-orange-600'">
+             {{ course.progress === 0 ? 'Start Course 🚀' : (course.progress === 100 ? 'Review Course 🔄' : 'Continue Learning ▶️') }}
+          </button>
+        </div>
+      </div>
+    </div>
+    
+  </div>
+
+  <!-- Empty State -->
+  <div *ngIf="filteredCourses.length === 0" class="text-center py-20">
+    <div class="text-6xl mb-4 opacity-50">🔍</div>
+    <h3 class="text-xl font-bold text-gray-900 mb-2">No courses found</h3>
+    <p class="text-gray-500 font-medium">Try selecting a different category.</p>
+  </div>
+</div>

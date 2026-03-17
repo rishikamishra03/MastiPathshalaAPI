@@ -1,0 +1,156 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  
+  <div *ngIf="isLoading" class="flex justify-center p-12">
+    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
+  </div>
+
+  <!-- Header / Level Progress -->
+  <div *ngIf="!isLoading" class="bg-white rounded-3xl shadow-sm border border-gray-100 p-8 mb-8 flex flex-col md:flex-row items-center justify-between">
+    <div class="flex items-center mb-6 md:mb-0">
+      <div class="h-24 w-24 rounded-full bg-primary-100 flex items-center justify-center text-5xl mr-6 border-4 border-primary-50 shadow-inner overflow-hidden">
+        <img *ngIf="child?.avatarUrl" [src]="child?.avatarUrl" class="w-full h-full object-cover">
+        <span *ngIf="!child?.avatarUrl">🧒</span>
+      </div>
+      <div>
+        <h1 class="text-3xl font-black text-primary-900">Welcome Back, {{ studentName }}! 🌟</h1>
+        <p class="text-gray-600 font-medium">Ready for another adventure?</p>
+      </div>
+    </div>
+    
+    <div class="bg-gray-50 rounded-2xl p-6 border border-gray-100 w-full md:w-96 text-center">
+      <div class="flex justify-between items-end mb-2">
+        <span class="text-lg font-bold text-gray-800">Level {{ level }}</span>
+        <span class="text-sm font-bold text-gray-500">{{ currentXP }} / {{ nextLevelXP }} XP</span>
+      </div>
+      <div class="w-full bg-gray-200 rounded-full h-4 shadow-inner overflow-hidden">
+        <div class="bg-gradient-to-r from-secondary to-orange-400 h-4 rounded-full transition-all duration-1000 ease-out" [style.width.%]="getProgressPercentage()"></div>
+      </div>
+      <p class="text-xs font-bold text-primary-600 mt-2 uppercase tracking-wide">
+        Only {{ nextLevelXP - currentXP }} XP to Level {{ level + 1 }}! 🔥
+      </p>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+    
+    <!-- Left Column: Up Next & Continue Learning -->
+    <div class="lg:col-span-2 space-y-8">
+      
+      <!-- Recommended Action -->
+      <div class="bg-gradient-to-r from-primary-500 to-primary-600 rounded-3xl p-8 text-white shadow-lg shadow-primary-500/30 flex items-center justify-between transform transition-transform hover:-translate-y-1">
+        <div>
+          <span class="bg-white text-primary-600 text-xs font-black uppercase tracking-wider px-3 py-1 rounded-full mb-3 inline-block shadow-sm">
+            Up Next
+          </span>
+          <h2 class="text-2xl font-black mb-1">Learning Adventure 🪐</h2>
+          <p class="text-primary-100 mb-0 font-medium text-sm">Start your exploration today!</p>
+        </div>
+        <button routerLink="/student/courses" class="bg-white text-primary-600 hover:bg-gray-50 h-16 w-16 rounded-full flex items-center justify-center text-2xl shadow-lg transition-transform hover:scale-105">
+          ▶️
+        </button>
+      </div>
+
+      <!-- Learning Hub Categories -->
+      <div>
+        <h3 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+          <span class="mr-2">🎒</span> Learning Hub
+        </h3>
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+          <div *ngFor="let category of categories" 
+               class="bg-white rounded-3xl p-6 border border-gray-100 shadow-sm hover:shadow-lg transition-all cursor-pointer group hover:-translate-y-1">
+            <div class="flex items-center justify-between mb-4">
+              <div [class]="'h-16 w-16 rounded-2xl text-white flex items-center justify-center text-3xl shadow-lg ' + category.color">
+                {{ category.icon }}
+              </div>
+              <span class="text-xs font-black text-primary-500 bg-primary-50 px-3 py-1 rounded-full uppercase tracking-wider">
+                {{ getCoursesByCategory(category.name).length }} Courses
+              </span>
+            </div>
+            <h4 class="font-black text-gray-900 text-xl mb-1">{{ category.name }}</h4>
+            <p class="text-sm text-gray-500 font-medium mb-4">Tap to start learning {{ category.name.toLowerCase() }}!</p>
+            
+            <div class="space-y-2">
+              <div *ngFor="let course of getCoursesByCategory(category.name) | slice:0:1" 
+                   class="bg-gray-50 rounded-xl p-3 flex items-center justify-between group-hover:bg-primary-50 transition-colors">
+                <span class="text-sm font-bold text-gray-700">{{ course.title }}</span>
+                <button [routerLink]="['/student/courses', course.id]" class="text-primary-500 font-black text-lg">▶️</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+ 
+       <!-- Quiz Zone -->
+       <div *ngIf="quizzes.length > 0" class="mt-12">
+         <h3 class="text-xl font-bold text-gray-900 mb-6 flex items-center">
+           <span class="mr-2">🎮</span> Quiz Zone
+         </h3>
+         <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+           <div *ngFor="let quiz of quizzes" 
+                class="bg-gradient-to-br from-white to-secondary/5 rounded-3xl p-6 border-2 border-secondary/20 shadow-sm hover:shadow-lg transition-all cursor-pointer group hover:-translate-y-1">
+             <div class="flex items-center justify-between mb-4">
+               <div class="h-14 w-14 rounded-2xl bg-secondary text-white flex items-center justify-center text-2xl shadow-md">
+                 🧩
+               </div>
+               <span class="text-[10px] font-black text-secondary bg-secondary/10 px-2 py-1 rounded-full uppercase tracking-tighter">
+                 Win +50 XP
+               </span>
+             </div>
+             <h4 class="font-black text-gray-900 text-lg mb-1">{{ quiz.title }}</h4>
+             <p class="text-xs text-gray-500 font-medium mb-4 line-clamp-1">{{ quiz.description || 'Test your knowledge!' }}</p>
+             <button [routerLink]="['/student/quiz', quiz.id]" 
+                     class="w-full bg-secondary text-white font-black py-3 rounded-xl shadow-md hover:bg-secondary/90 transition-colors flex items-center justify-center">
+               Play Quiz! 🚀
+             </button>
+           </div>
+         </div>
+       </div>
+ 
+     </div>
+
+    <!-- Right Column: Stats & Streaks -->
+    <div class="space-y-8">
+      <!-- Strike box -->
+      <div class="bg-white rounded-3xl p-6 shadow-sm border border-gray-100 text-center relative overflow-hidden">
+        <div class="absolute -right-6 -top-6 text-7xl opacity-10">🔥</div>
+        <div class="text-5xl mb-2 relative z-10">🔥</div>
+        <h3 class="text-4xl font-black text-secondary relative z-10">{{ dailyStreak }} Days</h3>
+        <p class="text-gray-500 font-bold text-sm mt-1 uppercase tracking-wide relative z-10">Learning Streak</p>
+        
+        <!-- Days layout -->
+        <div class="flex justify-center mt-6 space-x-2 relative z-10">
+          <div class="h-10 w-10 rounded-full bg-secondary text-white font-bold flex items-center justify-center shadow-sm">S</div>
+          <div class="h-10 w-10 rounded-full bg-secondary text-white font-bold flex items-center justify-center shadow-sm">M</div>
+          <div class="h-10 w-10 rounded-full bg-secondary text-white font-bold flex items-center justify-center shadow-sm">T</div>
+          <div class="h-10 w-10 rounded-full bg-secondary text-white font-bold flex items-center justify-center shadow-sm">W</div>
+          <div class="h-10 w-10 rounded-full bg-gray-100 text-gray-400 font-bold flex items-center justify-center">T</div>
+        </div>
+      </div>
+
+      <!-- Quick Navigation -->
+      <div class="bg-white rounded-3xl shadow-sm border border-gray-100 overflow-hidden">
+        <ul class="divide-y divide-gray-50">
+          <li>
+            <a routerLink="/student/courses" class="flex items-center justify-between p-5 hover:bg-gray-50 transition-colors group">
+              <div class="flex items-center">
+                <div class="h-10 w-10 rounded-xl bg-primary-100 text-primary-600 flex items-center justify-center text-xl mr-4 group-hover:scale-110 transition-transform">📚</div>
+                <span class="font-bold text-gray-800">All Courses</span>
+              </div>
+              <span class="text-gray-300 group-hover:text-primary-500 transition-colors">➔</span>
+            </a>
+          </li>
+          <li>
+            <a routerLink="/student/rewards" class="flex items-center justify-between p-5 hover:bg-gray-50 transition-colors group">
+              <div class="flex items-center">
+                <div class="h-10 w-10 rounded-xl bg-secondary opacity-90 text-white flex items-center justify-center text-xl mr-4 group-hover:scale-110 transition-transform">🏆</div>
+                <span class="font-bold text-gray-800">My Badges & Rewards</span>
+              </div>
+              <span class="text-gray-300 group-hover:text-secondary transition-colors">➔</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </div>
+
+  </div>
+</div>

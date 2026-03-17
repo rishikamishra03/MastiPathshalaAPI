@@ -1,0 +1,204 @@
+﻿Application bundle generation failed. [2.032 seconds]
+
+node.exe : [1m[31m[31mX 
+[41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+At C:\Program Files\nodejs\npx.ps1:29 char:3
++   & $NODE_EXE $NPX_CLI_JS $args
++   ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ( 
+   [1m[31m[31mX...r-compiler][0m:String)  
+   [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandEr 
+   ror
+ 
+
+    src/app/features/auth/login/login.componen
+t.html:26:86:
+[37m      26 Γöé ...il" type="email" 
+autocomplete="email" required 
+[32m[(ngModel)]="email"[37m
+         Γò╡                                  
+                 [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+LoginComponent.
+
+    src/app/features/auth/login/login.componen
+t.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./login.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/login/login.componen
+t.html:38:106:
+[37m      38 Γöé ...d" 
+autocomplete="current-password" required 
+[32m[(ngModel)]="password"[37m
+         Γò╡                                  
+              [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+LoginComponent.
+
+    src/app/features/auth/login/login.componen
+t.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./login.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/register/register.co
+mponent.html:23:72:
+[37m      23 Γöé ...ame" name="firstName" 
+type="text" required 
+[32m[(ngModel)]="firstName"[37m
+         Γò╡                                  
+             [32m~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+RegisterComponent.
+
+    src/app/features/auth/register/register.co
+mponent.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./register.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/register/register.co
+mponent.html:29:70:
+[37m      29 Γöé ...tName" name="lastName" 
+type="text" required 
+[32m[(ngModel)]="lastName"[37m
+         Γò╡                                  
+              [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+RegisterComponent.
+
+    src/app/features/auth/register/register.co
+mponent.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./register.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/register/register.co
+mponent.html:37:85:
+[37m      37 Γöé ...il" type="email" 
+autocomplete="email" required 
+[32m[(ngModel)]="email"[37m
+         Γò╡                                  
+                 [32m~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+RegisterComponent.
+
+    src/app/features/auth/register/register.co
+mponent.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./register.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/register/register.co
+mponent.html:44:73:
+[37m      44 Γöé ...d" name="password" 
+type="password" required 
+[32m[(ngModel)]="password"[37m
+         Γò╡                                  
+              [32m~~~~~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+RegisterComponent.
+
+    src/app/features/auth/register/register.co
+mponent.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./register.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/register/register.co
+mponent.html:54:47:
+[37m      54 Γöé ...pe="radio" name="role" 
+[32m[(ngModel)]="role"[37m value="Parent" 
+class=...
+         Γò╡                           
+[32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+RegisterComponent.
+
+    src/app/features/auth/register/register.co
+mponent.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./register.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+
+[31mX [41;31m[[41;97mERROR[41;31m][0m 
+[1mNG8002: Can't bind to 'ngModel' since it 
+isn't a known property of 'input'.[0m 
+[1m[35m[plugin angular-compiler][0m
+
+    src/app/features/auth/register/register.co
+mponent.html:58:47:
+[37m      58 Γöé ...pe="radio" name="role" 
+[32m[(ngModel)]="role"[37m value="Child" 
+class="...
+         Γò╡                           
+[32m~~~~~~~~~~~~~~~~~~[0m
+
+  Error occurs in the template of component 
+RegisterComponent.
+
+    src/app/features/auth/register/register.co
+mponent.ts:7:15:
+[37m      7 Γöé   templateUrl: 
+[32m'./register.component.html'[37m,
+        Γò╡                
+[32m~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m
+
+[39m[22m

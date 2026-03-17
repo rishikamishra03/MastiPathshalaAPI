@@ -1,0 +1,56 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Linq;
+using System.Threading.Tasks;
+using MastiPatshalaAPI.DTOs.Progress;
+using MastiPatshalaAPI.Models;
+using MastiPatshalaAPI.Repositories.Interfaces;
+using MastiPatshalaAPI.Services.Interfaces;
+
+namespace MastiPatshalaAPI.Services.Implementations;
+
+public class ProgressService : IProgressService
+{
+    private readonly IProgressRepository _progressRepository;
+    private readonly ILessonRepository _lessonRepository;
+
+    public ProgressService(
+        IProgressRepository progressRepository,
+        ILessonRepository lessonRepository)
+    {
+        _progressRepository = progressRepository;
+        _lessonRepository = lessonRepository;
+    }
+
+    public async Task<ChildCourseProgressDto> GetCourseProgressAsync(Guid childId, Guid courseId)
+    {
+        var progress = await _progressRepository.GetCourseProgressAsync(childId, courseId);
+        return MapToDto(progress);
+    }
+
+    public async Task<IEnumerable<ChildCourseProgressDto>> GetAllCoursesProgressAsync(Guid childId)
+    {
+        var progressList = await _progressRepository.GetAllCoursesProgressAsync(childId);
+        return progressList.Select(MapToDto);
+    }
+
+    public async Task UpdateLessonCompletionAsync(Guid childId, Guid lessonId, bool isCompleted)
+    {
+        var lesson = await _lessonRepository.GetByIdAsync(lessonId);
+        if (lesson == null) throw new ArgumentException("Invalid lesson.", nameof(lessonId));
+
+        await _progressRepository.UpdateLessonCompletionAsync(childId, lessonId, isCompleted);
+        await _progressRepository.SaveChangesAsync();
+    }
+
+    private static ChildCourseProgressDto MapToDto(ChildCourseProgress progress) =>
+        new()
+        {
+            ChildId = progress.ChildId,
+            CourseId = progress.CourseId,
+            CompletedLessons = progress.CompletedLessons,
+            TotalLessons = progress.TotalLessons,
+            CompletionPercentage = progress.CompletionPercentage
+        };
+}
+

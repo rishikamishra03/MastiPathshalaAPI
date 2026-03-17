@@ -1,0 +1,60 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <button routerLink="/student/dashboard" class="mb-6 flex items-center text-sm font-bold text-gray-500 hover:text-primary-600 transition-colors">
+    <span class="mr-2">←</span> Back to Dashboard
+  </button>
+
+  <!-- Rewards Header -->
+  <div class="bg-gradient-to-r from-primary-600 to-secondary rounded-3xl p-10 text-white shadow-xl mb-12 flex flex-col md:flex-row items-center justify-between overflow-hidden relative">
+     <!-- Background decoration -->
+     <div class="absolute -top-10 -right-10 text-9xl opacity-10 font-bold mix-blend-overlay rotate-12">★</div>
+     
+     <div class="relative z-10 flex flex-col md:flex-row items-center mb-6 md:mb-0">
+       <div class="h-24 w-24 rounded-full bg-white text-4xl flex items-center justify-center text-primary-600 shadow-xl mb-4 md:mb-0 md:mr-6 border-4 border-white/20">
+         🏆
+       </div>
+       <div class="text-center md:text-left">
+         <h1 class="text-4xl font-black mb-1">My Rewards Base</h1>
+         <p class="text-primary-100 font-medium">Keep learning to collect more badges!</p>
+       </div>
+     </div>
+
+     <div class="bg-white/20 backdrop-blur-md border border-white/30 rounded-2xl p-6 text-center relative z-10 w-full md:w-auto shadow-sm">
+        <p class="text-sm font-bold uppercase tracking-widest text-primary-100 mb-1">Total XP</p>
+        <p class="text-5xl font-black text-white drop-shadow-sm">{{ totalPoints }}</p>
+     </div>
+  </div>
+
+  <!-- Badge Cabinet -->
+  <h2 class="text-2xl font-black text-gray-900 mb-6 flex items-center">
+    <span class="mr-3">🏅</span> Badge Cabinet
+  </h2>
+  
+  <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+     <!-- Badge Cards -->
+     <div *ngFor="let badge of badges" 
+          [ngClass]="badge.earned ? 'bg-white border hover:shadow-lg hover:-translate-y-1 border-gray-100' : 'bg-gray-50 border-dashed border-2 border-gray-200 opacity-70 grayscale'"
+          class="rounded-3xl p-6 text-center shadow-sm transition-all transform flex flex-col relative overflow-hidden group">
+        
+        <!-- Earned notification label -->
+        <div *ngIf="badge.earned" class="absolute top-0 right-0 bg-success text-white text-[10px] font-black uppercase tracking-wider px-3 py-1 rounded-bl-xl shadow-sm z-10">
+          Earned!
+        </div>
+
+        <div [class]="(badge.earned ? badge.color : 'bg-gray-200') + ' h-24 w-24 mx-auto rounded-full flex items-center justify-center text-5xl mb-4 shadow-inner relative'">
+           <!-- Shine effect for earned badges -->
+           <div *ngIf="badge.earned" class="absolute inset-0 rounded-full bg-gradient-to-tr from-transparent to-white/40 group-hover:opacity-100 transition-opacity opacity-50"></div>
+           {{ badge.icon }}
+        </div>
+
+        <h3 [class]="badge.earned ? 'text-gray-900' : 'text-gray-500'" class="text-xl font-black leading-tight mb-2">{{ badge.name }}</h3>
+        <p [class]="badge.earned ? 'text-gray-600' : 'text-gray-400'" class="text-sm font-medium mb-4 flex-1">{{ badge.description }}</p>
+        
+        <div *ngIf="badge.earned" class="text-xs font-bold text-success bg-green-50 rounded-full py-1.5 px-3 inline-block mx-auto mt-auto">
+           {{ badge.earnedDate | date:'mediumDate' }}
+        </div>
+        <div *ngIf="!badge.earned" class="text-xs font-bold text-gray-500 bg-gray-200 rounded-full py-1.5 px-3 inline-block mx-auto mt-auto">
+           🔒 Locked
+        </div>
+     </div>
+  </div>
+</div>

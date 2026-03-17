@@ -1,0 +1,86 @@
+<div class="min-h-[80vh] flex items-center justify-center py-12 px-4 sm:px-6 lg:px-8">
+  <div class="max-w-md w-full bg-white rounded-2xl shadow-xl overflow-hidden border border-gray-100">
+    <!-- Header -->
+    <div class="bg-primary-50 py-6 px-8 text-center border-b border-primary-100">
+      <h2 class="text-3xl font-extrabold text-primary-600 tracking-tight">
+        Welcome Back! 👋
+      </h2>
+      <p class="mt-2 text-sm text-gray-600 font-medium">
+        Let's continue your learning adventure.
+      </p>
+    </div>
+
+    <!-- Form -->
+    <div class="p-8">
+      <form class="space-y-6" [formGroup]="loginForm" (ngSubmit)="onSubmit()">
+        <div *ngIf="errorMessage"
+          class="bg-red-50 text-red-600 p-3 rounded-lg text-sm font-semibold text-center border border-red-200">
+          {{ errorMessage }}
+        </div>
+
+        <div>
+          <label for="email" class="block text-sm font-bold text-gray-700">Email address</label>
+          <div class="mt-1 relative rounded-md shadow-sm">
+            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+              <span class="text-gray-400">✉️</span>
+            </div>
+            <input id="email" formControlName="email" type="email" autocomplete="email" required
+              class="focus:ring-primary-500 focus:border-primary-500 block w-full pl-10 sm:text-sm border-gray-300 rounded-lg py-3 bg-gray-50 text-gray-900 border"
+              [class.border-red-500]="loginForm.get('email')?.invalid && loginForm.get('email')?.touched"
+              placeholder="you@example.com">
+          </div>
+          <div *ngIf="loginForm.get('email')?.invalid && loginForm.get('email')?.touched" class="mt-1 text-xs text-red-500 font-medium">
+            Please enter a valid email address
+          </div>
+        </div>
+
+        <div>
+          <label for="password" class="block text-sm font-bold text-gray-700">Password</label>
+          <div class="mt-1 relative rounded-md shadow-sm">
+            <div class="absolute inset-y-0 left-0 pl-3 flex items-center pointer-events-none">
+              <span class="text-gray-400">🔒</span>
+            </div>
+            <input id="password" formControlName="password" type="password" autocomplete="current-password" required
+              class="focus:ring-primary-500 focus:border-primary-500 block w-full pl-10 sm:text-sm border-gray-300 rounded-lg py-3 bg-gray-50 text-gray-900 border"
+              [class.border-red-500]="loginForm.get('password')?.invalid && loginForm.get('password')?.touched"
+              placeholder="••••••••">
+          </div>
+          <div *ngIf="loginForm.get('password')?.invalid && loginForm.get('password')?.touched" class="mt-1 text-xs text-red-500 font-medium">
+            Password is required
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between">
+          <div class="flex items-center">
+            <input id="remember-me" formControlName="rememberMe" type="checkbox"
+              class="h-4 w-4 text-primary-600 focus:ring-primary-500 border-gray-300 rounded cursor-pointer">
+            <label for="remember-me" class="ml-2 block text-sm text-gray-700 font-medium cursor-pointer">
+              Remember me
+            </label>
+          </div>
+
+          <div class="text-sm border-b border-transparent hover:border-secondary transition-all">
+            <a href="#" class="font-bold text-secondary hover:text-orange-600">
+              Forgot password?
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <button type="submit" [disabled]="isLoading"
+            class="group relative w-full flex justify-center py-3 px-4 border border-transparent text-sm font-bold rounded-xl text-white bg-primary-500 hover:bg-primary-600 focus:outline-none focus:ring-2 focus:ring-offset-2 focus:ring-primary-500 transition-all shadow-md hover:shadow-lg disabled:opacity-70">
+            <span *ngIf="isLoading">Logging in... 🚀</span>
+            <span *ngIf="!isLoading">Sign in 🚀</span>
+          </button>
+        </div>
+      </form>
+
+      <div class="mt-6 text-center text-sm">
+        <span class="text-gray-600 font-medium">New to Masti Patshala? </span>
+        <a routerLink="/auth/register" class="font-bold text-primary-600 hover:text-primary-800 transition-colors">
+          Create an account
+        </a>
+      </div>
+    </div>
+  </div>
+</div>

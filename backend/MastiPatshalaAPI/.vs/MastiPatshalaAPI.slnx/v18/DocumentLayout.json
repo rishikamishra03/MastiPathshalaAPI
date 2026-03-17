@@ -1,0 +1,325 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\mastipatshalaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:mastipatshalaapi.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\services\\implementations\\progressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:services\\implementations\\progressservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\igamescorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\igamescorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\gamescorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\gamescorerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\ilessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\lessonrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\iquizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\iquizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\quizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\quizrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\ibadgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\ibadgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\badgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\badgerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\irewardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\irewardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\rewardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\rewardrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\ichildrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\ichildrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\childrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\childrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\interfaces\\iprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\interfaces\\iprogressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\repositories\\implementations\\progressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:repositories\\implementations\\progressrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|c:\\users\\miris\\onedrive\\desktop\\mastipatshala\\backend\\mastipatshalaapi\\services\\implementations\\badgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F934EAE0-D281-DAB8-DBA3-726AB501D5BA}|MastiPatshalaAPI.csproj|solutionrelative:services\\implementations\\badgeservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAH4AAAAAAAAAAAAAAHYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-12T16:21:50.233Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "ChildRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\ChildRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\ChildRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\ChildRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\ChildRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:33.73Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "IChildRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IChildRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IChildRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IChildRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IChildRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAABQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:29.648Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "RewardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\RewardRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\RewardRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\RewardRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\RewardRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:25.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IRewardRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IRewardRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IRewardRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IRewardRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IRewardRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAABYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:21.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-10T17:14:13.042Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "IProgressRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IProgressRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IProgressRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IProgressRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IProgressRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:42.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "ProgressRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\ProgressRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\ProgressRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\ProgressRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\ProgressRepository.cs",
+              "ViewState": "AgIAADcAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:57.293Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "BadgeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\BadgeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\BadgeRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\BadgeRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\BadgeRepository.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:15.002Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "BadgeService.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Services\\Implementations\\BadgeService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\BadgeService.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Services\\Implementations\\BadgeService.cs",
+              "RelativeToolTip": "Services\\Implementations\\BadgeService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:11:03.953Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "IBadgeRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IBadgeRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IBadgeRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IBadgeRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IBadgeRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAABYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:10.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "QuizRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\QuizRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\QuizRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\QuizRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\QuizRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:10:03.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "IQuizRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IQuizRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IQuizRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IQuizRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IQuizRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:09:57.432Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "LessonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\LessonRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\LessonRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\LessonRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\LessonRepository.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:09:48.683Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ILessonRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\ILessonRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\ILessonRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\ILessonRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\ILessonRepository.cs",
+              "ViewState": "AgIAAAcAAAAAAAAAAABYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:09:42.849Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "GameScoreRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\GameScoreRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Implementations\\GameScoreRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Implementations\\GameScoreRepository.cs",
+              "RelativeToolTip": "Repositories\\Implementations\\GameScoreRepository.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAIBQwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:09:37.879Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IGameScoreRepository.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IGameScoreRepository.cs",
+              "RelativeDocumentMoniker": "Repositories\\Interfaces\\IGameScoreRepository.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Repositories\\Interfaces\\IGameScoreRepository.cs",
+              "RelativeToolTip": "Repositories\\Interfaces\\IGameScoreRepository.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAABYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:09:31.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ProgressService.cs",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Services\\Implementations\\ProgressService.cs",
+              "RelativeDocumentMoniker": "Services\\Implementations\\ProgressService.cs",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\Services\\Implementations\\ProgressService.cs",
+              "RelativeToolTip": "Services\\Implementations\\ProgressService.cs",
+              "ViewState": "AgIAACoAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-11T12:07:33.339Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MastiPatshalaAPI.csproj",
+              "DocumentMoniker": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\MastiPatshalaAPI.csproj",
+              "RelativeDocumentMoniker": "MastiPatshalaAPI.csproj",
+              "ToolTip": "C:\\Users\\miris\\OneDrive\\Desktop\\MastiPatshala\\backend\\MastiPatshalaAPI\\MastiPatshalaAPI.csproj",
+              "RelativeToolTip": "MastiPatshalaAPI.csproj",
+              "ViewState": "AgIAABMAAAAAAAAAAABBwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-03-11T12:07:21.397Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

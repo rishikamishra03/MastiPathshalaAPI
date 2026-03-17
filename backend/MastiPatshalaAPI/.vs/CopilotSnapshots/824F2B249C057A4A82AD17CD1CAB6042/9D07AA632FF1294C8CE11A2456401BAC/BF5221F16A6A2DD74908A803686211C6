@@ -1,0 +1,14 @@
+﻿using MastiPatshalaAPI.Models;
+
+namespace MastiPatshalaAPI.Repositories.Interfaces;
+
+public interface IGameScoreRepository
+{
+    Task<GameScore?> GetByIdAsync(Guid id);
+    Task<IEnumerable<GameScore>> GetAllAsync();
+    Task AddAsync(GameScore entity);
+    void Update(GameScore entity);
+    void Remove(GameScore entity);
+    Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
+}
+

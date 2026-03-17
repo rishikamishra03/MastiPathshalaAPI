@@ -1,0 +1,75 @@
+<div class="px-4 py-8 max-w-7xl mx-auto sm:px-6 lg:px-8">
+  <div class="flex items-center justify-between mb-8">
+    <div>
+      <h1 class="text-3xl font-bold tracking-tight text-neutral-900">Admin Dashboard</h1>
+      <p class="mt-1 text-sm text-neutral-500">Overview of Masti Patshala platform statistics.</p>
+    </div>
+  </div>
+
+  <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
+    <!-- Stat Cards -->
+    <div class="overflow-hidden bg-white rounded-lg shadow-sm">
+      <div class="p-5">
+        <div class="flex items-center">
+          <div class="flex-shrink-0">
+            <span class="text-2xl">👨‍🎓</span>
+          </div>
+          <div class="flex-1 w-0 ml-5">
+            <dl>
+              <dt class="text-sm font-medium text-neutral-500 truncate">Total Students</dt>
+              <dd class="text-3xl font-semibold text-neutral-900">{{totalStudents}}</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="overflow-hidden bg-white rounded-lg shadow-sm">
+      <div class="p-5">
+        <div class="flex items-center">
+          <div class="flex-shrink-0">
+            <span class="text-2xl">👩‍👦</span>
+          </div>
+          <div class="flex-1 w-0 ml-5">
+            <dl>
+              <dt class="text-sm font-medium text-neutral-500 truncate">Total Parents</dt>
+              <dd class="text-3xl font-semibold text-neutral-900">{{totalParents}}</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="overflow-hidden bg-white rounded-lg shadow-sm">
+      <div class="p-5">
+        <div class="flex items-center">
+          <div class="flex-shrink-0">
+            <span class="text-2xl">📚</span>
+          </div>
+          <div class="flex-1 w-0 ml-5">
+            <dl>
+              <dt class="text-sm font-medium text-neutral-500 truncate">Active Courses</dt>
+              <dd class="text-3xl font-semibold text-neutral-900">{{activeCourses}}</dd>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="mt-8 overflow-hidden bg-white rounded-lg shadow-sm">
+    <div class="px-5 py-5 border-b border-neutral-200">
+      <h3 class="text-lg font-medium leading-6 text-neutral-900">Recent Registrations</h3>
+    </div>
+    <ul role="list" class="divide-y divide-neutral-200">
+      <li *ngFor="let reg of recentRegistrations" class="px-5 py-4">
+        <div class="flex items-center justify-between">
+          <p class="text-sm font-medium text-primary-600 truncate">{{reg.name}}</p>
+          <div class="flex flex-shrink-0 ml-2">
+            <p class="inline-flex px-2 text-xs font-semibold leading-5 text-green-800 bg-green-100 rounded-full">
+              {{reg.role}}
+            </p>
+          </div>
+        </div>
+      </li>
+    </ul>
+  </div>
+</div>

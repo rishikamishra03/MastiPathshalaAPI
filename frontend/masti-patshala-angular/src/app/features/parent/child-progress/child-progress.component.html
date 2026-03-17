@@ -1,0 +1,79 @@
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+  <button [routerLink]="['/parent/child', childId]" class="mb-6 flex items-center text-sm font-bold text-gray-500 hover:text-primary-600 transition-colors">
+    <span class="mr-2">←</span> Back to Profile
+  </button>
+
+  <div *ngIf="isLoading" class="flex justify-center p-12">
+    <div class="animate-spin rounded-full h-12 w-12 border-b-2 border-primary-600"></div>
+  </div>
+
+  <div *ngIf="!isLoading && child">
+    <div class="flex items-center mb-8">
+       <img *ngIf="child.avatarUrl" [src]="child.avatarUrl" class="h-16 w-16 rounded-full border-2 border-white shadow-sm mr-4">
+       <div>
+         <h1 class="text-3xl font-extrabold text-primary-900">{{ child.nickname }}'s Progress 📈</h1>
+         <p class="mt-1 text-sm text-gray-600">Track scores, playtime, and completed lessons.</p>
+       </div>
+    </div>
+
+    <!-- Analytics Dashboard -->
+    <div class="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-4 mb-8">
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex items-center">
+         <div class="h-12 w-12 rounded-full bg-success bg-opacity-10 flex items-center justify-center text-success text-2xl mr-4">⭐</div>
+         <div><p class="text-sm font-bold text-gray-500 uppercase">Avg Score</p><p class="text-2xl font-black text-gray-900">92%</p></div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex items-center">
+         <div class="h-12 w-12 rounded-full bg-primary-500 bg-opacity-10 flex items-center justify-center text-primary-600 text-2xl mr-4">⏱️</div>
+         <div><p class="text-sm font-bold text-gray-500 uppercase">Play Time</p><p class="text-2xl font-black text-gray-900">14 hrs</p></div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex items-center">
+         <div class="h-12 w-12 rounded-full bg-secondary bg-opacity-10 flex items-center justify-center text-secondary text-2xl mr-4">🏅</div>
+         <div><p class="text-sm font-bold text-gray-500 uppercase">Badges</p><p class="text-2xl font-black text-gray-900">8</p></div>
+      </div>
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6 flex items-center">
+         <div class="h-12 w-12 rounded-full bg-accent bg-opacity-10 flex items-center justify-center text-accent text-2xl mr-4">📚</div>
+         <div><p class="text-sm font-bold text-gray-500 uppercase">Lessons</p><p class="text-2xl font-black text-gray-900">24</p></div>
+      </div>
+    </div>
+
+    <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+      <!-- Recent Scores List -->
+      <div class="lg:col-span-2 bg-white rounded-2xl shadow-sm border border-gray-100 overflow-hidden">
+        <div class="px-6 py-5 border-b border-gray-100 bg-gray-50">
+          <h3 class="text-lg leading-6 font-bold text-gray-900">Recent Quiz Results</h3>
+        </div>
+        <ul class="divide-y divide-gray-100">
+          <li *ngFor="let score of recentScores" class="px-6 py-4 hover:bg-gray-50 transition-colors">
+            <div class="flex items-center justify-between">
+              <div>
+                 <p class="text-sm font-bold text-primary-900">{{ score.subject }}</p>
+                 <p class="text-xs text-gray-500 mt-1">{{ score.date | date:'short' }}</p>
+              </div>
+              <div class="px-3 py-1 rounded-full text-sm font-bold"
+                   [ngClass]="score.score >= 90 ? 'bg-success text-white' : (score.score >= 70 ? 'bg-warning text-white' : 'bg-red-500 text-white')">
+                {{ score.score }}%
+              </div>
+            </div>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Streaks / Charts mock -->
+      <div class="bg-white rounded-2xl shadow-sm border border-gray-100 p-6">
+        <h3 class="text-lg leading-6 font-bold text-gray-900 mb-6">Learning Streak 🔥</h3>
+        <div class="flex justify-center items-end space-x-2 h-32 border-b border-gray-200 pb-2">
+           <div class="w-8 bg-gray-200 rounded-t-md h-12"></div>
+           <div class="w-8 bg-success rounded-t-md h-24 relative group"><div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100">Mon</div></div>
+           <div class="w-8 bg-success rounded-t-md h-16 relative group"><div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100">Tue</div></div>
+           <div class="w-8 bg-success rounded-t-md h-32 relative group"><div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100">Wed</div></div>
+           <div class="w-8 bg-gray-200 rounded-t-md h-4"></div>
+           <div class="w-8 bg-success rounded-t-md h-20 relative group"><div class="absolute -top-8 left-1/2 transform -translate-x-1/2 bg-gray-800 text-white text-xs px-2 py-1 rounded opacity-0 group-hover:opacity-100">Fri</div></div>
+        </div>
+        <div class="mt-6 text-center">
+           <p class="text-3xl font-black text-secondary">4 Days</p>
+           <p class="text-sm font-medium text-gray-500 mt-1">Current active streak</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

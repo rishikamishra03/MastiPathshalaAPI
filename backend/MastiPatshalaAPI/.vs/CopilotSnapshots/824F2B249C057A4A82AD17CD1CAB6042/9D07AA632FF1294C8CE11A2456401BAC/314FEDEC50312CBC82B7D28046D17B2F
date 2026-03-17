@@ -1,0 +1,14 @@
+﻿using MastiPatshalaAPI.Models;
+
+namespace MastiPatshalaAPI.Repositories.Interfaces;
+
+public interface IQuizRepository
+{
+    Task<Quiz?> GetByIdAsync(Guid id);
+    Task<IEnumerable<Quiz>> GetAllAsync();
+    Task AddAsync(Quiz entity);
+    void Update(Quiz entity);
+    void Remove(Quiz entity);
+    Task<int> SaveChangesAsync(CancellationToken cancellationToken = default);
+}
+
